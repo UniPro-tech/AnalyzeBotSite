@@ -18,7 +18,7 @@ jobs:
         with:
           bun-version: latest
       - name: Setup Biome
-        uses: biomejs/setup-biome@29711cbb52afee00eb13aeb30636592f9edc0088 # v2
+        uses: biomejs/setup-biome@77af1e9ce0cc32955e83b0c3e30c28ae3b81cab7 # v2
         with:
           version: latest
       - name: Run Biome
